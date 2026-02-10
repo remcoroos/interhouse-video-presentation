@@ -43,6 +43,34 @@
             box-sizing: border-box;
         }
 
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero {
+            opacity: 0;
+        }
+
+        .videos-section {
+            opacity: 0;
+        }
+
+        .summary-section {
+            opacity: 0;
+        }
+
         body {
             font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             background: var(--it-bg);
@@ -216,27 +244,19 @@
             gap: 40px;
         }
 
-        .video-card {
-            background: transparent;
-            border-radius: 0;
-            overflow: visible;
-            border: none;
-            box-shadow: none;
-        }
-
         .video-card:hover {
-            transform: translateY(-4px);
+            transform: translateY(-8px);
             box-shadow: none;
         }
 
         .video-preview {
-            border-radius: 8px;
+            border-radius: 12px;
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
             position: relative;
             overflow: hidden;
             cursor: pointer;
             background: #000;
-            transition: all 0.3s ease;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
             margin-bottom: 20px;
         }
 
@@ -646,13 +666,13 @@
     </header>
 
     <!-- Hero -->
-    <section class="hero">
+    <section class="hero animate-fade-in">
         <div class="hero-label">
             <span class="dot"></span>
-            Video Project — Afgerond
+            Video Project — Voltooid
         </div>
         <h1>Social Media Video's<br><span>Interhouse Sassenheim</span></h1>
-        <p class="hero-subtitle">Rijnsburgerweg 5, Voorhout — Te Huur</p>
+        <p class="hero-subtitle">Huize Elsgeest — Rijnsburgerweg 5, Voorhout (Te Huur)</p>
 
         <div class="hero-meta">
             <div class="meta-item">
@@ -665,7 +685,7 @@
             </div>
             <div class="meta-item">
                 <span class="meta-label">Datum</span>
-                <span class="meta-value">10 februari 2025</span>
+                <span class="meta-value">10 februari 2026</span>
             </div>
             <div class="meta-item">
                 <span class="meta-label">Versies</span>
@@ -679,7 +699,7 @@
     </div>
 
     <!-- Videos -->
-    <section class="videos-section">
+    <section class="videos-section animate-fade-in" style="animation-delay: 0.2s;">
         <h2 class="section-title">Video Deliverables</h2>
         <p class="section-desc">Klik op een preview om de video af te spelen, of download direct via de knop.</p>
 
@@ -704,7 +724,7 @@
                         <span class="platform-tag">Stories</span>
                     </div>
                     <h3 class="video-title">9:16 Vertical</h3>
-                    <p class="video-specs">1080 × 1920 px · 55s · 55MB</p>
+                    <p class="video-specs">1080 × 1920 px · 51s · 50MB</p>
                     <a href="videos/social_media_9x16_rijnsburgerweg5.mp4" download class="download-btn">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -769,7 +789,7 @@
                         <span class="platform-tag">Facebook Feed</span>
                     </div>
                     <h3 class="video-title">1:1 Vierkant</h3>
-                    <p class="video-specs">1080 × 1080 px · 55s · 39MB</p>
+                    <p class="video-specs">1080 × 1080 px · 51s · 35MB</p>
                     <a href="videos/social_media_1x1_rijnsburgerweg5.mp4" download class="download-btn">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -785,7 +805,7 @@
     </section>
 
     <!-- Suggestions Section -->
-    <section class="summary-section">
+    <section class="summary-section animate-fade-in" style="animation-delay: 0.4s;">
         <div class="summary-card suggestions-card">
             <h2 class="suggestions-title">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -801,11 +821,12 @@
                     <h3 class="suggestion-group-title">Aanbevolen Verbetering</h3>
                     <ul class="change-list">
                         <li><strong>⭐ Key selling points als tekst:</strong> Voeg features toe als tekst overlay (bijv.
-                            "4 slaapkamers",
-                            "Tuin op het zuiden"). 85% van social media video's wordt zonder geluid
+                            "Villa Huize Elsgeest",
+                            "348 m² woonoppervlakte", "Perceel van 1.0 hectare"). 85% van social media video's wordt
+                            zonder geluid
                             bekeken — tekst verhoogt engagement significant.</li>
                         <li><strong>Call-to-Action:</strong> Voeg aan het
-                            einde een duidelijke CTA toe zoals "Bel 071-XXX XXXX" of "Plan een bezichtiging" voor
+                            einde een duidelijke CTA toe zoals "Bel 0252 22 54 50" of "Plan een bezichtiging" voor
                             directe conversie.</li>
                     </ul>
                 </div>
@@ -835,7 +856,7 @@
     </div>
 
     <!-- Summary -->
-    <section class="summary-section">
+    <section class="summary-section animate-fade-in" style="animation-delay: 0.6s;">
         <div class="summary-card">
             <h2 class="section-title-alt">Projectsamenvatting</h2>
             <div class="summary-grid">
