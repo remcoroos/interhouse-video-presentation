@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap"
         rel="stylesheet">
     <style>
         :root {
@@ -93,25 +93,27 @@
 
         /* ===== HERO ===== */
         .hero {
-            padding: 140px 32px 64px;
-            max-width: 1200px;
+            padding: 160px 0 80px;
+            max-width: 1140px;
             margin: 0 auto;
+            padding-left: 24px;
+            padding-right: 24px;
         }
 
         .hero-label {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: var(--it-gray-50);
-            border: none;
-            border-radius: 100px;
-            padding: 8px 18px;
+            background: transparent;
+            border: 1px solid var(--it-gray-200);
+            border-radius: 4px;
+            padding: 6px 12px;
             font-size: 11px;
             font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
+            letter-spacing: 1px;
             color: var(--it-gray-500);
-            margin-bottom: 32px;
+            margin-bottom: 24px;
         }
 
         .hero-label .dot {
@@ -119,28 +121,15 @@
             height: 6px;
             background: var(--it-green);
             border-radius: 50%;
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-
-            0%,
-            100% {
-                opacity: 1;
-            }
-
-            50% {
-                opacity: 0.4;
-            }
         }
 
         .hero h1 {
             font-family: 'Montserrat', sans-serif;
-            font-size: 38px;
+            font-size: 42px;
             font-weight: 600;
             color: var(--it-primary);
-            line-height: 1.2;
-            margin-bottom: 12px;
+            line-height: 1.1;
+            margin-bottom: 16px;
             letter-spacing: -0.5px;
         }
 
@@ -149,16 +138,20 @@
         }
 
         .hero-subtitle {
-            font-size: 16px;
+            font-size: 18px;
             color: var(--it-gray-500);
-            font-weight: 400;
+            font-weight: 300;
             margin-bottom: 48px;
+            max-width: 600px;
         }
 
         .hero-meta {
-            display: flex;
-            gap: 32px;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            border-top: 1px solid var(--it-gray-200);
+            padding-top: 24px;
+            max-width: 800px;
         }
 
         .meta-item {
@@ -197,52 +190,58 @@
 
         /* ===== VIDEOS SECTION ===== */
         .videos-section {
-            max-width: 1200px;
+            max-width: 1140px;
             margin: 0 auto;
-            padding: 64px 32px;
+            padding: 80px 24px;
         }
 
         .section-title {
             font-family: 'Montserrat', sans-serif;
-            font-size: 20px;
-            font-weight: 600;
-            color: var(--it-primary);
-            margin-bottom: 6px;
-            letter-spacing: -0.3px;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--it-gray-400);
+            margin-bottom: 32px;
+            display: block;
         }
 
         .section-desc {
-            font-size: 14px;
-            color: var(--it-gray-500);
-            margin-bottom: 40px;
+            display: none;
         }
 
         .video-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 28px;
+            gap: 40px;
         }
 
         .video-card {
-            background: var(--it-white);
-            border-radius: var(--radius-lg);
-            overflow: hidden;
-            border: 1px solid var(--it-gray-100);
-            transition: all 0.25s ease;
-            position: relative;
+            background: transparent;
+            border-radius: 0;
+            overflow: visible;
+            border: none;
+            box-shadow: none;
         }
 
         .video-card:hover {
-            box-shadow: var(--shadow-lg);
-            transform: translateY(-2px);
-            border-color: var(--it-gray-200);
+            transform: translateY(-4px);
+            box-shadow: none;
         }
 
         .video-preview {
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
             position: relative;
             overflow: hidden;
             cursor: pointer;
             background: #000;
+            transition: all 0.3s ease;
+            margin-bottom: 20px;
+        }
+
+        .video-card:hover .video-preview {
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
         }
 
         .video-preview video {
@@ -303,33 +302,11 @@
         }
 
         .video-info {
-            padding: 20px;
+            padding: 0;
         }
 
         .video-badge {
-            display: inline-block;
-            font-size: 10px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.2px;
-            padding: 4px 10px;
-            border-radius: 6px;
-            margin-bottom: 10px;
-        }
-
-        .badge-vertical {
-            background: #EEF2FF;
-            color: #4F46E5;
-        }
-
-        .badge-landscape {
-            background: #FEF3C7;
-            color: #B45309;
-        }
-
-        .badge-square {
-            background: #ECFDF5;
-            color: #059669;
+            display: none;
         }
 
         .video-title {
@@ -343,131 +320,119 @@
         .video-specs {
             font-size: 13px;
             color: var(--it-gray-400);
-            margin-bottom: 16px;
+            margin-bottom: 12px;
         }
 
         .video-platforms {
             display: flex;
             flex-wrap: wrap;
-            gap: 6px;
-            margin-bottom: 16px;
+            gap: 8px;
+            margin-bottom: 20px;
         }
 
         .platform-tag {
             font-size: 11px;
             font-weight: 500;
-            padding: 3px 10px;
-            border-radius: 100px;
-            background: var(--it-gray-100);
-            color: var(--it-gray-600);
+            color: var(--it-gray-500);
+            background: transparent;
+            padding: 0;
+            border: none;
+        }
+
+        .platform-tag::after {
+            content: "•";
+            margin-left: 8px;
+            color: var(--it-gray-300);
+        }
+
+        .platform-tag:last-child::after {
+            display: none;
         }
 
         .download-btn {
-            display: flex;
+            display: inline-flex;
             align-items: center;
-            justify-content: center;
             gap: 8px;
-            width: 100%;
-            padding: 12px;
-            background: var(--it-primary);
-            color: white;
-            border: none;
-            border-radius: 10px;
-            font-family: 'Montserrat', sans-serif;
             font-size: 13px;
             font-weight: 600;
-            cursor: pointer;
-            transition: all 0.2s ease;
+            color: var(--it-accent);
             text-decoration: none;
+            background: transparent;
+            padding: 0;
+            width: auto;
+            border-radius: 0;
+            transition: opacity 0.2s;
         }
 
         .download-btn:hover {
-            background: #2d3548;
-            box-shadow: var(--shadow-md);
+            background: transparent;
+            box-shadow: none;
+            opacity: 0.8;
         }
 
         .download-btn svg {
-            width: 16px;
-            height: 16px;
+            width: 14px;
+            height: 14px;
         }
 
         /* ===== SUMMARY SECTION ===== */
         .summary-section {
-            max-width: 1200px;
+            max-width: 1140px;
             margin: 0 auto;
-            padding: 0 32px 80px;
+            padding: 0 24px 120px;
         }
 
         .summary-card {
             background: var(--it-white);
-            border-radius: var(--radius-lg);
-            border: 1px solid var(--it-gray-100);
+            border-radius: 8px;
+            border: 1px solid var(--it-gray-200);
             padding: 48px;
         }
 
-        .summary-card h2 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 20px;
-            font-weight: 600;
-            color: var(--it-primary);
-            margin-bottom: 32px;
-            letter-spacing: -0.3px;
-        }
-
-        .suggestions-card {
-            background: #FFFBEB;
-            border-color: #FEF3C7;
-        }
-
-        .suggestions-title {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: #92400E !important;
-        }
-
-        .suggestion-group-title {
-            color: #B45309 !important;
-            font-size: 13px !important;
-            margin-bottom: 16px !important;
-        }
-
-        .suggestion-tip {
-            margin-top: 24px;
-            padding-top: 24px;
-            border-top: 1px solid #FEF3C7;
-        }
-
-        .suggestion-tip p {
-            font-size: 13px;
-            color: #78350F;
-            margin: 0;
-            font-weight: 500;
-        }
-
+        .summary-card h2,
         .section-title-alt {
             font-family: 'Montserrat', sans-serif;
-            font-size: 20px;
-            font-weight: 600;
-            color: var(--it-primary);
-            margin-bottom: 32px;
-            letter-spacing: -0.3px;
-        }
-
-        .summary-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 32px;
-        }
-
-        .summary-col h3 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 13px;
+            font-size: 14px;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
-            color: var(--it-accent);
-            margin-bottom: 16px;
+            color: var(--it-gray-400);
+            margin-bottom: 32px;
+        }
+
+        /* Suggestions Card Restyle */
+        .suggestions-card {
+            background: #FAFAFA;
+            border: none;
+            border-left: 4px solid #DF7E62;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .suggestions-title {
+            color: var(--it-primary) !important;
+            font-size: 18px !important;
+            margin-bottom: 24px !important;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 600;
+            text-transform: none !important;
+            letter-spacing: normal !important;
+        }
+
+        .suggestions-title svg {
+            color: #DF7E62;
+            width: 20px;
+            height: 20px;
+        }
+
+        .suggestion-group-title {
+            color: var(--it-primary) !important;
+            font-size: 14px !important;
+            font-weight: 600 !important;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 16px !important;
         }
 
         .change-list {
@@ -477,7 +442,7 @@
 
         .change-list li {
             position: relative;
-            padding-left: 24px;
+            padding-left: 20px;
             margin-bottom: 12px;
             font-size: 14px;
             line-height: 1.6;
@@ -488,16 +453,34 @@
             content: '';
             position: absolute;
             left: 0;
-            top: 8px;
-            width: 10px;
-            height: 10px;
-            border-radius: 3px;
-            background: var(--it-green);
+            top: 10px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--it-gray-300);
         }
 
         .change-list li.removed::before {
             background: var(--it-accent);
-            border-radius: 50%;
+        }
+
+        .suggestion-tip {
+            border-top: 1px solid var(--it-gray-200);
+            margin-top: 32px;
+            padding-top: 24px;
+        }
+
+        .suggestion-tip p {
+            font-size: 13px;
+            color: var(--it-gray-600) !important;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
         }
 
         .specs-table {
@@ -537,7 +520,7 @@
             text-align: center;
             padding: 32px 24px;
             border-top: 1px solid var(--it-gray-200);
-            background: var(--it-white);
+            background: transparent;
         }
 
         .footer p {
@@ -563,16 +546,16 @@
                 margin: 0 auto;
             }
 
+            .hero-meta {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
             .summary-grid {
                 grid-template-columns: 1fr;
             }
 
             .hero h1 {
                 font-size: 32px;
-            }
-
-            .hero-meta {
-                gap: 20px;
             }
         }
 
@@ -715,15 +698,13 @@
                     </div>
                 </div>
                 <div class="video-info">
-                    <span class="video-badge badge-vertical">9:16 Verticaal</span>
-                    <h3 class="video-title">Stories / Reels / TikTok</h3>
-                    <p class="video-specs">1080 × 1920 px · 55 sec · 55 MB</p>
                     <div class="video-platforms">
                         <span class="platform-tag">Instagram Reels</span>
                         <span class="platform-tag">TikTok</span>
                         <span class="platform-tag">Stories</span>
-                        <span class="platform-tag">YouTube Shorts</span>
                     </div>
+                    <h3 class="video-title">9:16 Vertical</h3>
+                    <p class="video-specs">1080 × 1920 px · 55s · 55MB</p>
                     <a href="videos/social_media_9x16_rijnsburgerweg5.mp4" download class="download-btn">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -750,14 +731,13 @@
                     </div>
                 </div>
                 <div class="video-info">
-                    <span class="video-badge badge-landscape">16:9 Landscape</span>
-                    <h3 class="video-title">Facebook / LinkedIn / YouTube</h3>
-                    <p class="video-specs">1920 × 1080 px · 55 sec · 55 MB</p>
                     <div class="video-platforms">
-                        <span class="platform-tag">Facebook Feed</span>
+                        <span class="platform-tag">Facebook</span>
                         <span class="platform-tag">LinkedIn</span>
                         <span class="platform-tag">YouTube</span>
                     </div>
+                    <h3 class="video-title">16:9 Landscape</h3>
+                    <p class="video-specs">1920 × 1080 px · 55s · 55MB</p>
                     <a href="videos/social_media_16x9_rijnsburgerweg5.mp4" download class="download-btn">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -784,13 +764,12 @@
                     </div>
                 </div>
                 <div class="video-info">
-                    <span class="video-badge badge-square">1:1 Vierkant</span>
-                    <h3 class="video-title">Instagram Feed / Facebook</h3>
-                    <p class="video-specs">1080 × 1080 px · 55 sec · 39 MB</p>
                     <div class="video-platforms">
                         <span class="platform-tag">Instagram Feed</span>
                         <span class="platform-tag">Facebook Feed</span>
                     </div>
+                    <h3 class="video-title">1:1 Vierkant</h3>
+                    <p class="video-specs">1080 × 1080 px · 55s · 39MB</p>
                     <a href="videos/social_media_1x1_rijnsburgerweg5.mp4" download class="download-btn">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -804,10 +783,6 @@
             </div>
         </div>
     </section>
-
-    <div class="divider">
-        <hr>
-    </div>
 
     <!-- Suggestions Section -->
     <section class="summary-section">
@@ -901,14 +876,6 @@
                         <tr>
                             <td>Muziek</td>
                             <td>Originele achtergrondmuziek (Max Marks)</td>
-                        </tr>
-                        <tr>
-                            <td>Scènes</td>
-                            <td>12 geselecteerde fragmenten</td>
-                        </tr>
-                        <tr>
-                            <td>Branding</td>
-                            <td>Interhouse logo + objectgegevens</td>
                         </tr>
                     </table>
                 </div>
