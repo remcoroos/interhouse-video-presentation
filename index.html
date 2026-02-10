@@ -18,22 +18,23 @@
             --it-primary: #3D4761;
             --it-accent: #E73E1D;
             --it-green: #28A155;
-            --it-bg: #F8F9FB;
+            --it-bg: #FAFBFC;
             --it-white: #FFFFFF;
+            --it-gray-50: #F9FAFB;
             --it-gray-100: #F3F4F6;
             --it-gray-200: #E5E7EB;
+            --it-gray-300: #D1D5DB;
             --it-gray-400: #9CA3AF;
             --it-gray-500: #6B7280;
             --it-gray-600: #4B5563;
             --it-gray-700: #374151;
             --it-gray-900: #111827;
-            --radius: 12px;
-            --radius-lg: 16px;
-            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
-            --shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
-            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.06);
-            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
-            --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.04);
+            --radius: 8px;
+            --radius-lg: 12px;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+            --shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.04);
+            --shadow-lg: 0 4px 8px rgba(0, 0, 0, 0.06);
         }
 
         * {
@@ -46,7 +47,7 @@
             font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             background: var(--it-bg);
             color: var(--it-gray-700);
-            line-height: 1.6;
+            line-height: 1.65;
             -webkit-font-smoothing: antialiased;
         }
 
@@ -57,44 +58,43 @@
             left: 0;
             right: 0;
             z-index: 100;
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--it-gray-200);
-            transition: box-shadow 0.3s ease;
         }
 
         .header.scrolled {
-            box-shadow: var(--shadow-md);
+            box-shadow: var(--shadow-sm);
         }
 
         .header-inner {
-            max-width: 1100px;
+            max-width: 1200px;
             margin: 0 auto;
-            padding: 16px 24px;
+            padding: 20px 32px;
             display: flex;
             align-items: center;
             justify-content: space-between;
         }
 
         .header-logo {
-            height: 32px;
+            height: 28px;
             width: auto;
         }
 
         .header-badge {
             font-family: 'Montserrat', sans-serif;
-            font-size: 11px;
+            font-size: 10px;
             font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 1.5px;
+            letter-spacing: 1.8px;
             color: var(--it-gray-400);
         }
 
         /* ===== HERO ===== */
         .hero {
-            padding: 120px 24px 48px;
-            max-width: 1100px;
+            padding: 140px 32px 64px;
+            max-width: 1200px;
             margin: 0 auto;
         }
 
@@ -102,16 +102,16 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: var(--it-white);
-            border: 1px solid var(--it-gray-200);
+            background: var(--it-gray-50);
+            border: none;
             border-radius: 100px;
-            padding: 6px 16px;
-            font-size: 12px;
+            padding: 8px 18px;
+            font-size: 11px;
             font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--it-primary);
-            margin-bottom: 24px;
+            letter-spacing: 1.2px;
+            color: var(--it-gray-500);
+            margin-bottom: 32px;
         }
 
         .hero-label .dot {
@@ -136,11 +136,12 @@
 
         .hero h1 {
             font-family: 'Montserrat', sans-serif;
-            font-size: 42px;
-            font-weight: 700;
+            font-size: 38px;
+            font-weight: 600;
             color: var(--it-primary);
-            line-height: 1.15;
-            margin-bottom: 8px;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
         }
 
         .hero h1 span {
@@ -148,10 +149,10 @@
         }
 
         .hero-subtitle {
-            font-size: 18px;
+            font-size: 16px;
             color: var(--it-gray-500);
             font-weight: 400;
-            margin-bottom: 32px;
+            margin-bottom: 48px;
         }
 
         .hero-meta {
@@ -183,57 +184,58 @@
 
         /* ===== DIVIDER ===== */
         .divider {
-            max-width: 1100px;
+            max-width: 1200px;
             margin: 0 auto;
-            padding: 0 24px;
+            padding: 0 32px;
         }
 
         .divider hr {
             border: none;
             height: 1px;
-            background: var(--it-gray-200);
+            background: var(--it-gray-100);
         }
 
         /* ===== VIDEOS SECTION ===== */
         .videos-section {
-            max-width: 1100px;
+            max-width: 1200px;
             margin: 0 auto;
-            padding: 48px 24px;
+            padding: 64px 32px;
         }
 
         .section-title {
             font-family: 'Montserrat', sans-serif;
-            font-size: 24px;
-            font-weight: 700;
+            font-size: 20px;
+            font-weight: 600;
             color: var(--it-primary);
-            margin-bottom: 8px;
+            margin-bottom: 6px;
+            letter-spacing: -0.3px;
         }
 
         .section-desc {
-            font-size: 15px;
+            font-size: 14px;
             color: var(--it-gray-500);
-            margin-bottom: 36px;
+            margin-bottom: 40px;
         }
 
         .video-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
+            gap: 28px;
         }
 
         .video-card {
             background: var(--it-white);
             border-radius: var(--radius-lg);
             overflow: hidden;
-            border: 1px solid var(--it-gray-200);
-            transition: all 0.3s ease;
+            border: 1px solid var(--it-gray-100);
+            transition: all 0.25s ease;
             position: relative;
         }
 
         .video-card:hover {
-            box-shadow: var(--shadow-xl);
-            transform: translateY(-4px);
-            border-color: transparent;
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-2px);
+            border-color: var(--it-gray-200);
         }
 
         .video-preview {
@@ -391,24 +393,65 @@
 
         /* ===== SUMMARY SECTION ===== */
         .summary-section {
-            max-width: 1100px;
+            max-width: 1200px;
             margin: 0 auto;
-            padding: 0 24px 64px;
+            padding: 0 32px 80px;
         }
 
         .summary-card {
             background: var(--it-white);
             border-radius: var(--radius-lg);
-            border: 1px solid var(--it-gray-200);
-            padding: 40px;
+            border: 1px solid var(--it-gray-100);
+            padding: 48px;
         }
 
         .summary-card h2 {
             font-family: 'Montserrat', sans-serif;
-            font-size: 22px;
-            font-weight: 700;
+            font-size: 20px;
+            font-weight: 600;
             color: var(--it-primary);
-            margin-bottom: 24px;
+            margin-bottom: 32px;
+            letter-spacing: -0.3px;
+        }
+
+        .suggestions-card {
+            background: #FFFBEB;
+            border-color: #FEF3C7;
+        }
+
+        .suggestions-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #92400E !important;
+        }
+
+        .suggestion-group-title {
+            color: #B45309 !important;
+            font-size: 13px !important;
+            margin-bottom: 16px !important;
+        }
+
+        .suggestion-tip {
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid #FEF3C7;
+        }
+
+        .suggestion-tip p {
+            font-size: 13px;
+            color: #78350F;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .section-title-alt {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--it-primary);
+            margin-bottom: 32px;
+            letter-spacing: -0.3px;
         }
 
         .summary-grid {
@@ -768,10 +811,9 @@
 
     <!-- Suggestions Section -->
     <section class="summary-section">
-        <div class="summary-card"
-            style="background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%); border-color: #F59E0B;">
-            <h2 style="display: flex; align-items: center; gap: 12px; color: #92400E;">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        <div class="summary-card suggestions-card">
+            <h2 class="suggestions-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                     stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10" />
                     <path d="M12 16v-4" />
@@ -781,34 +823,33 @@
             </h2>
             <div class="summary-grid">
                 <div class="summary-col">
-                    <h3 style="color: #B45309;">Aanbevolen Verbetering</h3>
+                    <h3 class="suggestion-group-title">Aanbevolen Verbetering</h3>
                     <ul class="change-list">
-                        <li style="color: var(--it-gray-700);"><strong>⭐ Key selling points toevoegen als
-                                tekst:</strong> Voeg belangrijke features toe als tekst overlay (bijv. "4 slaapkamers",
-                            "Tuin op het zuiden", "Nabij centrum"). 85% van social media video's wordt zonder geluid
+                        <li><strong>⭐ Key selling points als tekst:</strong> Voeg features toe als tekst overlay (bijv.
+                            "4 slaapkamers",
+                            "Tuin op het zuiden"). 85% van social media video's wordt zonder geluid
                             bekeken — tekst verhoogt engagement significant.</li>
-                        <li style="color: var(--it-gray-700);"><strong>Call-to-Action toevoegen:</strong> Voeg aan het
-                            einde een duidelijke CTA toe zoals "Bel 071-XXX XXXX" of "Plan een bezichtiging" met
-                            telefoonnummer of website URL voor directe conversie.</li>
+                        <li><strong>Call-to-Action:</strong> Voeg aan het
+                            einde een duidelijke CTA toe zoals "Bel 071-XXX XXXX" of "Plan een bezichtiging" voor
+                            directe conversie.</li>
                     </ul>
                 </div>
                 <div class="summary-col">
-                    <h3 style="color: #B45309;">Overige Suggesties</h3>
+                    <h3 class="suggestion-group-title">Overige Opties</h3>
                     <ul class="change-list">
-                        <li style="color: var(--it-gray-700);"><strong>Muzieklicentie verifiëren:</strong> Check of de
-                            huidige muziek (Max Marks) commercieel gebruikt mag worden, of vervang door royalty-free
-                            alternatief.</li>
-                        <li style="color: var(--it-gray-700);"><strong>A/B testing:</strong> Test verschillende
-                            thumbnails en eerste 3 seconden voor optimale engagement op social media.</li>
-                        <li style="color: var(--it-gray-700);"><strong>Kortere versie voor ads:</strong> Voor betaalde
-                            campagnes adviseren we een 15-30 sec versie met directe CTA in de eerste 3 seconden.</li>
+                        <li><strong>Muzieklicentie:</strong> Verifieer commercieel gebruik van de huidige track of kies
+                            een royalty-free alternatief.</li>
+                        <li><strong>A/B testing:</strong> Test verschillende thumbnails en openingsscènes voor optimale
+                            resultaten.</li>
+                        <li><strong>Ad-optimalisatie:</strong> Maak kortere 15s versies specifiek voor betaalde
+                            advertentie-campagnes.</li>
                     </ul>
                 </div>
             </div>
-            <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(180, 83, 9, 0.2);">
-                <p style="font-size: 13px; color: #78350F; margin: 0; font-weight: 500;">
-                    <strong>💡 Tip:</strong> Deze video's zijn geoptimaliseerd voor organisch bereik. Voor maximale
-                    impact raden we aan de eerste suggestie (key selling points als tekst) te implementeren.
+            <div class="suggestion-tip">
+                <p>
+                    <strong>💡 Tip:</strong> Voor maximale impact raden we aan om te starten met de key selling points
+                    als tekst overlays.
                 </p>
             </div>
         </div>
@@ -821,18 +862,17 @@
     <!-- Summary -->
     <section class="summary-section">
         <div class="summary-card">
-            <h2>Projectsamenvatting</h2>
+            <h2 class="section-title-alt">Projectsamenvatting</h2>
             <div class="summary-grid">
                 <div class="summary-col">
                     <h3>Wat is er gedaan</h3>
                     <ul class="change-list">
-                        <li>Video ingekort van 2:30 naar ~55 seconden met behoud van alle essentiële scènes</li>
-                        <li>Smart-crop toegepast voor 3 formaten: verticaal (9:16), landscape (16:9) en vierkant (1:1)
-                        </li>
-                        <li>Wit Interhouse logo bovenaan toegevoegd als permanente watermark</li>
-                        <li>Objectgegevens onderaan: "TE HUUR" + adres met gradient overlay</li>
-                        <li>Doorlopende achtergrondmuziek met fade-out aan het einde</li>
-                        <li class="removed">Shot met Interhouse bedrijfsauto (blauwe zijkant) verwijderd</li>
+                        <li>Video ingekort van 2:30 naar ~55 seconden</li>
+                        <li>Smart-crop toegepast voor 3 formaten (9:16, 16:9 en 1:1)</li>
+                        <li>Wit Interhouse logo als permanente watermark</li>
+                        <li>Objectgegevens onderaan met subtiele gradient</li>
+                        <li>Achtergrondmuziek gefade voor een professioneel slot</li>
+                        <li class="removed">Shot met blauwe bedrijfsauto verwijderd</li>
                     </ul>
                 </div>
                 <div class="summary-col">
